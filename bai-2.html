@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bài 2: Tìm kiếm và đánh giá thông tin học thuật · Phạm Minh Đức | VNU-USSH</title>
+  <meta name="description" content="Bài tập 2 mục 2.4 - Tìm kiếm học thuật nâng cao và bảng đánh giá xếp hạng độ tin cậy 10 tài liệu chuyên ngành." />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <div class="page-shell">
+    <header class="topbar">
+      <a href="index.html" class="brand">
+        <span class="brand-script">Đức<span>.</span></span>
+        <span class="brand-tag">25032535 · VNU-USSH</span>
+      </a>
+      <nav aria-label="Điều hướng chính">
+        <ul class="nav-links">
+          <li><a href="index.html" class="nav-link">Giới thiệu</a></li>
+          <li><a href="du-an.html" class="nav-link active">Dự án</a></li>
+          <li><a href="tong-ket.html" class="nav-link">Tổng kết</a></li>
+        </ul>
+      </nav>
+      <a href="assets/docs/bt2.docx" download class="btn-talk">
+        ⬇ Tải bt2.docx
+      </a>
+    </header>
+
+    <div class="detail-layout">
+      <aside class="detail-sidebar" aria-label="Danh sách 6 bài tập">
+        <div class="sidebar-stick">
+          <div class="sidebar-heading">Hệ thống 6 Bài tập</div>
+          <ul class="task-nav-list">
+            <li class="task-nav-item"><a href="bai-1.html"><span class="task-nav-num">01</span><span>Quản lý tệp & thư mục</span></a></li>
+<li class="task-nav-item"><a href="bai-2.html" class="active"><span class="task-nav-num">02</span><span>Thông tin học thuật</span></a></li>
+<li class="task-nav-item"><a href="bai-3.html"><span class="task-nav-num">03</span><span>Viết Prompt hiệu quả</span></a></li>
+<li class="task-nav-item"><a href="bai-4.html"><span class="task-nav-num">04</span><span>Hợp tác trực tuyến</span></a></li>
+<li class="task-nav-item"><a href="bai-5.html"><span class="task-nav-num">05</span><span>Sáng tạo nội dung AI</span></a></li>
+<li class="task-nav-item"><a href="bai-6.html"><span class="task-nav-num">06</span><span>Liêm chính & Đạo đức AI</span></a></li>
+          </ul>
+          <div class="sidebar-download-box">
+            <h4>Tài liệu bài làm gốc</h4>
+            <p>Tải trực tiếp tệp báo cáo Word nguyên bản đã nộp cho học phần.</p>
+            <a href="assets/docs/bt2.docx" download class="btn-primary-blue" style="width:100%; justify-content:center; padding:10px 14px; font-size:0.82rem;">
+              ⬇ Tải về bt2.docx
+            </a>
+          </div>
+        </div>
+      </aside>
+
+      <main class="detail-main">
+        <div class="breadcrumb">
+          <a href="index.html">Giới thiệu</a> <span>/</span> <a href="du-an.html">Dự án</a> <span>/</span> <span>Bài 2</span>
+        </div>
+        
+<header class="detail-header">
+  <div class="creation-cat"><span class="creation-num">BÀI 02</span> Bài 2: Khai thác dữ liệu và thông tin · Mục 2.4</div>
+  <h1 class="detail-title">Tìm kiếm và đánh giá thông tin học thuật</h1>
+  <p style="color:var(--ink-soft);">Chủ đề chuyên ngành: <strong>Ứng dụng Trí tuệ Nhân tạo (AI) và Chuyển đổi số trong Quản trị Thư viện Số và Dịch vụ Thông tin tại các Thư viện Đại học</strong></p>
+  <div class="detail-req-box">
+    <strong>Yêu cầu đề bài (Mục 2.4):</strong> Trình bày kết quả tìm kiếm học thuật bằng các toán tử nâng cao và bảng đánh giá nguồn tin đã thực hiện.
+  </div>
+</header>
+
+<section class="detail-section">
+  <h2><span class="sec-badge">1</span> Mục tiêu &amp; Chiến lược tìm kiếm bằng toán tử nâng cao</h2>
+  <p>Để thu thập nguồn tài liệu có giá trị học thuật cao từ <strong>Google Scholar, Scopus/Web of Science, CSDL Thư viện ĐHQGHN</strong> và cổng văn bản Chính phủ, mình thiết lập hệ thống truy vấn kết hợp toán tử Boolean (<code>AND</code>, <code>OR</code>), dấu ngoặc kép cụm từ chính xác (<code>"..."</code>) và bộ lọc loại tệp/miền:</p>
+  <pre class="code-tree"><span class="hl-muted"># 1. Truy vấn bài báo khoa học quốc tế (Google Scholar / Scopus):</span>
+<span class="hl-green">("artificial intelligence" OR "generative AI" OR ChatGPT) AND ("academic libraries" OR "digital library")</span>
+
+<span class="hl-muted"># 2. Truy vấn tổng quan hệ thống &amp; khung năng lực thư viện đại học:</span>
+<span class="hl-blue">"academic library" AND ("digital transformation" OR "intelligent libraries") filetype:pdf</span>
+
+<span class="hl-muted"># 3. Truy vấn học thuật &amp; chính sách chuyển đổi số thư viện tại Việt Nam:</span>
+<span class="hl-amber">("trí tuệ nhân tạo" OR "chuyển đổi số") AND "thư viện" site:gov.vn OR site:vjol.info.vn</span></pre>
+</section>
+
+<section class="detail-section">
+  <h2><span class="sec-badge">2</span> Bảng tổng hợp đánh giá &amp; Xếp hạng độ tin cậy (10 Nguồn tin)</h2>
+  <p>Mười nguồn tài liệu (bao gồm 6 bài báo khoa học trong và ngoài nước, 2 sách chuyên khảo quốc tế, 1 văn bản quy phạm pháp luật của Thủ tướng Chính phủ và 1 báo cáo chính sách Châu Âu) được kiểm định theo 5 trụ cột: <em>Tác giả, Đơn vị xuất bản, Phương pháp nghiên cứu, Trích dẫn &amp; Ảnh hưởng, Tính cập nhật</em>:</p>
+  <div class="table-wrap"><table class="data-table"><thead><tr><th>stt</th><th>Tên tài liệu / Tác giả</th><th>Loại hình tài liệu</th><th>Tác giả &amp; Đơn vị xuất bản</th><th>Phương pháp nghiên cứu</th><th>Trích dẫn &amp; Ảnh hưởng</th><th>Tính cập nhật</th><th>Xếp hạng độ tin cậy</th></tr></thead><tbody><tr><td>1</td><td>Cox, A. M. (2023)</td><td>Bài báo khoa học</td><td>Chuyên gia uy tín / JASIST (SSCI/Scopus Q1)</td><td>Lý thuyết &amp; Khung năng lực</td><td>Rất cao</td><td>2023 (Cực kỳ cập nhật</td><td>Cấp 1 (Xuất sắc)</td></tr><tr><td>2</td><td>Lund &amp; Wang (2023)</td><td>Bài báo khoa học</td><td>Chuyên gia AI / Library Hi Tech News (Scopus)</td><td>Phỏng vấn AI thực nghiệm</td><td>Rất cao (&gt;900 cit.)</td><td>2023 (Cực kỳ cập nhật)</td><td>Cấp 1 (Xuất sắc)</td></tr><tr><td>3</td><td>Asemi et al. (2021)</td><td>Bài báo khoa học</td><td>Nhóm nghiên cứu quốc tế / Library Hi Tech (Q1/Q2)</td><td>Tổng quan hệ thống (SLR)</td><td>Cao (&gt;120 cit.)</td><td>2021 (Cập nhật tốt)</td><td>Cấp 1 (Xuất sắc)</td></tr><tr><td>4</td><td>Hervieux &amp; Wheatley (2022)</td><td>Sách chuyên khảo</td><td>Thủ thư ĐH McGill / NXB ACRL (ALA - Mỹ)</td><td>Tuyển tập Case studies</td><td>Rất cao</td><td>2022 (Cập nhật tốt)</td><td>Cấp 1 (Xuất sắc)</td></tr><tr><td>5</td><td>Wheatley &amp; Hervieux (2020)</td><td>Bài báo khoa học</td><td>Thủ thư ĐH McGill / Information Services &amp; Use</td><td>Quét môi trường (27 trường ĐH)</td><td>Khá - Cao</td><td>2020 (Trung bình)</td><td>Cấp 2 (Rất cao)</td></tr><tr><td>6</td><td>Brant &amp; Ramachandran (2026)</td><td>Sách chuyên khảo</td><td>Giáo sư / NXB World Scientific</td><td>Tổng hợp &amp; Phân tích khung số</td><td>Mới xuất bản</td><td>2026 (Mới nhất)</td><td>Cấp 2 (Rất cao)</td></tr><tr><td>7</td><td>Thủ tướng Chính phủ (2021)</td><td>Văn bản pháp lý</td><td>Thủ tướng Chính phủ / Công báo Việt Nam</td><td>Văn kiện chính sách quốc gia</td><td>Chuẩn mực pháp lý tối cao</td><td>2021 (Còn hiệu lực đến 2030)</td><td>Cấp 3 (Đặc thù Pháp lý tối cao)</td></tr><tr><td>8</td><td>Nguyễn Thị Tú Quyên (2025)</td><td>Bài báo khoa học</td><td>Nhà nghiên cứu VN / Tạp chí Thông tin &amp; Tư liệu</td><td>Tổng hợp &amp; Khảo sát thực tiễn</td><td>Uy tín cấp quốc gia</td><td>2025 (Cực kỳ cập nhật</td><td>Cấp 3 (Cao - Uy tín Quốc gia)</td></tr><tr><td>9</td><td>Lê Đức Thắng (2024)</td><td>Bài báo khoa học</td><td>Chuyên gia ngành / Tạp chí Thư viện Việt Nam</td><td>Nghiên cứu trường hợp (Case study)</td><td>Ứng dụng thực tiễn trong nước</td><td>2024 (Rất cập nhật)</td><td>Cấp 4 (Khá - Định hướng thực tiễn)</td></tr><tr><td>10</td><td>Cox, A. (2020)</td><td>Báo cáo chính sách</td><td>PGS. Andrew Cox / Hiệp hội SCONUL (Anh)</td><td>Hiệp hội SCONUL (Anh)Phân tích khuyến nghị chính sách</td><td>Định hướng Châu Âu</td><td>2020 (Trung bình)</td><td>Cấp 4 (Khá - Định hướng chính sách)</td></tr></tbody></table></div>
+</section>
+
+<section class="detail-section">
+  <h2><span class="sec-badge">3</span> Phân tích kiểm định chi tiết từng nguồn tài liệu</h2>
+  <div class="bullet-cards" style="grid-template-columns: 1fr;">
+    <div class="b-card"><strong>1. Cox, A. M. (2023) — JASIST (Scopus Q1 / SSCI)</strong><p>PGS.TS. Andrew M. Cox (Đại học Sheffield, Anh) – chuyên gia hàng đầu thế giới về AI và quản trị tri thức thư viện. Công bố trên JASIST (Wiley, Q1 Scopus/SSCI). Phương pháp phân tích lý thuyết khung năng lực kết hợp xã hội học nghề nghiệp; lượng trích dẫn cao, cực kỳ cập nhật (2023).</p></div><div class="b-card"><strong>2. Lund, B. D., &amp; Wang, T. (2023) — Library Hi Tech News</strong><p>TS. Brady D. Lund (ĐH North Texas, Mỹ) &amp; Ting Wang. Xuất bản bởi Emerald Publishing (Scopus). Khảo sát thực nghiệm phỏng vấn trực tiếp mô hình ChatGPT; đạt &gt;900 trích dẫn trên Google Scholar, là công trình tiên phong nghiên cứu tác động của GPT đối với học thuật và thư viện.</p></div><div class="b-card"><strong>3. Wheatley, A., &amp; Hervieux, S. (2020) — Information Services &amp; Use</strong><p>Hai thủ thư nghiên cứu từ Đại học McGill (Canada), xuất bản trên IOS Press. Thực hiện quét môi trường (Environmental scan) dữ liệu chiến lược tại 27 đại học nghiên cứu hàng đầu Bắc Mỹ, làm mốc đối chiếu chuyển đổi số trước và sau làn sóng Generative AI.</p></div><div class="b-card"><strong>4. Asemi, A., Ko, A., &amp; Nowkarizi, M. (2021) — Library Hi Tech</strong><p>Nhóm nghiên cứu quốc tế ĐH Corvinus (Hungary) &amp; ĐH Ferdowsi (Iran), tạp chí Q1/Q2 Emerald. Áp dụng phương pháp Tổng quan hệ thống (Systematic Literature Review - SLR) từ Web of Science &amp; Scopus (&gt;120 trích dẫn).</p></div><div class="b-card"><strong>5. Nguyễn Thị Tú Quyên (2025) — Tạp chí Thông tin và Tư liệu</strong><p>Công bố trên Tạp chí Thông tin và Tư liệu (Viện Thông tin KHXH – Viện Hàn lâm KHXH Việt Nam), tạp chí tính điểm Hội đồng Giáo sư Nhà nước. Phân tích thực trạng ứng dụng NLP và Chatbot trong hoạt động thông tin – thư viện tại Việt Nam.</p></div><div class="b-card"><strong>6. Lê Đức Thắng (2024) — Tạp chí Thư viện Việt Nam</strong><p>Xuất bản trên cơ quan ngôn luận chuyên môn của Thư viện Quốc gia Việt Nam. Phân tích Case study thiết kế lại sản phẩm – dịch vụ thư viện Việt Nam trong bối cảnh đổi mới sáng tạo và chuyển đổi số.</p></div><div class="b-card"><strong>7. Hervieux, S., &amp; Wheatley, A. (Eds.) (2022) — Sách chuyên khảo ACRL / ALA</strong><p>Xuất bản bởi Hiệp hội Thư viện Đại học và Nghiên cứu (ACRL) thuộc Hiệp hội Thư viện Hoa Kỳ (ALA) – cuốn cẩm nang chuẩn mực toàn cầu tuyển tập các mô hình triển khai AI thực tế tại thư viện đại học.</p></div><div class="b-card"><strong>8. Brant, N. J., &amp; Ramachandran, H. (2026) — World Scientific Publishing</strong><p>Sách chuyên khảo hàn lâm quốc tế phân tích khung chiến lược chuyển đổi số, hạ tầng dữ liệu mở và mô hình dịch vụ số phục vụ nghiên cứu và học tập (xuất bản mới nhất 2026).</p></div><div class="b-card"><strong>9. Thủ tướng Chính phủ (2021) — Quyết định số 206/QĐ-TTg</strong><p>Văn kiện chính sách chiến lược quốc gia phê duyệt “Chương trình chuyển đổi số ngành thư viện đến năm 2025, định hướng đến năm 2030” – giá trị pháp lý bắt buộc khi xây dựng đề án chuyển đổi số thư viện Việt Nam.</p></div><div class="b-card"><strong>10. Cox, A. (2020) — SCONUL Position Paper</strong><p>Báo cáo khuyến nghị chính sách của Hiệp hội Thư viện Đại học và Quốc gia Vương quốc Anh (SCONUL), đóng vai trò khung tham chiếu chiến lược cho các thư viện đại học Châu Âu.</p></div>
+  </div>
+</section>
+
+<section class="detail-section">
+  <h2><span class="sec-badge">4</span> Tổng hợp Kết luận &amp; Danh mục tài liệu tham khảo chuẩn hóa</h2>
+  <p>Chuyển đổi số và ứng dụng trí tuệ nhân tạo đã và đang tạo ra cuộc cách mạng sâu sắc trong quản trị thư viện số và tổ chức dịch vụ thông tin tại các cơ sở giáo dục đại học — đánh dấu bước chuyển dịch từ lưu trữ truyền thống sang hệ sinh thái tri thức thông minh lấy người dùng làm trung tâm. Trong kỷ nguyên số, AI đóng vai trò công cụ hỗ trợ đắc lực (biên mục tự động, tối ưu tìm kiếm, tham khảo số 24/7, phân tích dữ liệu bổ sung vốn tài liệu), song tư duy quản trị chiến lược và cam kết liêm chính khoa học của cán bộ thư viện vẫn là nhân tố quyết định sự phát triển bền vững.</p>
+  <h3>Danh mục tham khảo (10 nguồn chuẩn học thuật)</h3>
+  <div class="b-card" style="background:#FAFBFD;">
+    <p style="font-size:0.86rem; margin-bottom:8px;">1. Asemi, A., Ko, A. and Nowkarizi, M. (2021) &#x27;Intelligent libraries: A review on expert systems, artificial intelligence, and robot&#x27;, Library Hi Tech, 39(2), pp. 412–434.</p><p style="font-size:0.86rem; margin-bottom:8px;">2.Brant, N.J. and Ramachandran, H. (2026) Digital Transformation in Academic Libraries for Research and Learning. Singapore: World Scientific Publishing.</p><p style="font-size:0.86rem; margin-bottom:8px;">3.Cox, A. (2020) SCONUL Position Paper: Artificial Intelligence and Higher Education Libraries. London: Society of College, National and University Libraries (SCONUL).</p><p style="font-size:0.86rem; margin-bottom:8px;">4.Cox, A.M. (2023) &#x27;How artificial intelligence might change academic library work: Applying the competencies literature and the theory of the professions&#x27;, Journal of the Association for Information Science and Technology, 74(3), pp. 367–380.</p><p style="font-size:0.86rem; margin-bottom:8px;">5.Hervieux, S. and Wheatley, A. (eds) (2022) The Rise of AI: Implications and Applications of Artificial Intelligence in Academic Libraries. Chicago: Association of College and Research Libraries.</p><p style="font-size:0.86rem; margin-bottom:8px;">6.Lê, Đ.T. (2024) &#x27;Thiết kế lại sản phẩm - dịch vụ thư viện Việt Nam trong bối cảnh đổi mới sáng tạo, chuyển đổi số&#x27;, Tạp chí Thư viện Việt Nam.</p><p style="font-size:0.86rem; margin-bottom:8px;">7.Lund, B.D. and Wang, T. (2023) &#x27;Chatting about ChatGPT: How may AI and GPT impact academia and libraries?&#x27;, Library Hi Tech News, 40(3), pp. 26–29.</p><p style="font-size:0.86rem; margin-bottom:8px;">8.Nguyễn, T.T.Q. (2025) &#x27;Ứng dụng trí tuệ nhân tạo trong hoạt động thông tin, thư viện&#x27;, Tạp chí Thông tin và Tư liệu, (1), tr. 36–43.</p><p style="font-size:0.86rem; margin-bottom:8px;">9.Thủ tướng Chính phủ (2021) Quyết định số 206/QĐ-TTg ngày 11/02/2021 phê duyệt Chương trình chuyển đổi số ngành thư viện đến năm 2025, định hướng đến năm 2030. Hà Nội: Chính phủ Nước CHXHCN Việt Nam.</p><p style="font-size:0.86rem; margin-bottom:8px;">10.Wheatley, A. and Hervieux, S. (2020) &#x27;Artificial intelligence in academic libraries: An environmental scan&#x27;, Information Services &amp; Use, 39(4), pp. 347–356.</p>
+  </div>
+</section>
+
+        <div class="detail-pager">
+          <a href="bai-1.html" class="btn-ghost">← Bài 1</a>
+          <a href="du-an.html" class="btn-ghost">Danh sách 6 Dự án</a>
+          <a href="bai-3.html" class="btn-primary-blue">Bài 3 tiếp theo →</a>
+        </div>
+      </main>
+    </div>
+
+    <footer class="site-footer">
+      <div><strong>Phạm Minh Đức</strong> · MSSV: 25032535 · Lớp QHX13 · Ngành Thông tin - Thư viện (VNU-USSH)</div>
+      <div class="footer-links">
+        <a href="index.html">Giới thiệu</a>
+        <a href="du-an.html">Dự án (6 Bài tập)</a>
+        <a href="tong-ket.html">Tổng kết</a>
+      </div>
+    </footer>
+  </div>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

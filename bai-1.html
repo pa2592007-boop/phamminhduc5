@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bài 1: Thao tác cơ bản với tệp tin và thư mục · Phạm Minh Đức | VNU-USSH</title>
+  <meta name="description" content="Bài tập 1 mục 1.4 - Cấu trúc thư mục tối ưu, quy tắc đặt tên tệp và 12 ảnh minh chứng File Explorer." />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <div class="page-shell">
+    <header class="topbar">
+      <a href="index.html" class="brand">
+        <span class="brand-script">Đức<span>.</span></span>
+        <span class="brand-tag">25032535 · VNU-USSH</span>
+      </a>
+      <nav aria-label="Điều hướng chính">
+        <ul class="nav-links">
+          <li><a href="index.html" class="nav-link">Giới thiệu</a></li>
+          <li><a href="du-an.html" class="nav-link active">Dự án</a></li>
+          <li><a href="tong-ket.html" class="nav-link">Tổng kết</a></li>
+        </ul>
+      </nav>
+      <a href="assets/docs/bt1.docx" download class="btn-talk">
+        ⬇ Tải bt1.docx
+      </a>
+    </header>
+
+    <div class="detail-layout">
+      <aside class="detail-sidebar" aria-label="Danh sách 6 bài tập">
+        <div class="sidebar-stick">
+          <div class="sidebar-heading">Hệ thống 6 Bài tập</div>
+          <ul class="task-nav-list">
+            <li class="task-nav-item"><a href="bai-1.html" class="active"><span class="task-nav-num">01</span><span>Quản lý tệp & thư mục</span></a></li>
+<li class="task-nav-item"><a href="bai-2.html"><span class="task-nav-num">02</span><span>Thông tin học thuật</span></a></li>
+<li class="task-nav-item"><a href="bai-3.html"><span class="task-nav-num">03</span><span>Viết Prompt hiệu quả</span></a></li>
+<li class="task-nav-item"><a href="bai-4.html"><span class="task-nav-num">04</span><span>Hợp tác trực tuyến</span></a></li>
+<li class="task-nav-item"><a href="bai-5.html"><span class="task-nav-num">05</span><span>Sáng tạo nội dung AI</span></a></li>
+<li class="task-nav-item"><a href="bai-6.html"><span class="task-nav-num">06</span><span>Liêm chính & Đạo đức AI</span></a></li>
+          </ul>
+          <div class="sidebar-download-box">
+            <h4>Tài liệu bài làm gốc</h4>
+            <p>Tải trực tiếp tệp báo cáo Word nguyên bản đã nộp cho học phần.</p>
+            <a href="assets/docs/bt1.docx" download class="btn-primary-blue" style="width:100%; justify-content:center; padding:10px 14px; font-size:0.82rem;">
+              ⬇ Tải về bt1.docx
+            </a>
+          </div>
+        </div>
+      </aside>
+
+      <main class="detail-main">
+        <div class="breadcrumb">
+          <a href="index.html">Giới thiệu</a> <span>/</span> <a href="du-an.html">Dự án</a> <span>/</span> <span>Bài 1</span>
+        </div>
+        
+<header class="detail-header">
+  <div class="creation-cat"><span class="creation-num">BÀI 01</span> Bài 1: Máy tính và các thiết bị ngoại vi · Mục 1.4</div>
+  <h1 class="detail-title">Thao tác cơ bản với tệp tin và thư mục</h1>
+  <p style="color:var(--ink-soft);">Sinh viên thực hiện: <strong>Phạm Minh Đức</strong> · MSSV: <strong>25032535</strong> · Lớp: <strong>QHX13</strong></p>
+  <div class="detail-req-box">
+    <strong>Yêu cầu đề bài (Mục 1.4):</strong> Trình bày cấu trúc thư mục tối ưu và quy tắc đặt tên tệp đã thiết lập, kèm ảnh chụp minh họa quá trình thao tác thực tế.
+  </div>
+</header>
+
+<section class="detail-section">
+  <h2><span class="sec-badge">1</span> Mục tiêu bài tập</h2>
+  <div class="bullet-cards">
+    <div class="b-card">
+      <strong>Tổ chức cây thư mục khoa học</strong>
+      <p>Thiết lập phân vùng lưu trữ tách biệt khỏi ổ hệ thống và phân cấp thư mục gốc – thư mục con rõ ràng để tra cứu nhanh chóng.</p>
+    </div>
+    <div class="b-card">
+      <strong>Chuẩn hóa quy tắc đặt tên tệp</strong>
+      <p>Áp dụng cách đặt tên tệp PascalCase / viết liền không dấu hoặc phân tách bằng dấu gạch dưới (<code>_</code>), phản ánh chính xác nội dung tệp.</p>
+    </div>
+    <div class="b-card">
+      <strong>Thành thạo 12 thao tác quản trị tệp</strong>
+      <p>Thực hiện chính xác chuỗi thao tác khởi tạo, đổi tên, sao chép, di chuyển, xóa tạm thời, xóa vĩnh viễn (Shift+Delete) và phục hồi dữ liệu.</p>
+    </div>
+  </div>
+</section>
+
+<section class="detail-section">
+  <h2><span class="sec-badge">2</span> Cấu trúc thư mục tối ưu &amp; Quy tắc đặt tên tệp</h2>
+  <p>Trong quá trình học tập đại học và thực hành ngành <strong>Thông tin - Thư viện</strong>, mình thiết lập cấu trúc cây thư mục phân tầng kết hợp quy ước đặt tên không dấu nhất quán giúp tránh lỗi đường dẫn và dễ đồng bộ đám mây:</p>
+  <pre class="code-tree"><span class="hl-blue">📁 D:\ (hoặc Documents\)</span>
+└── <span class="hl-green">📁 VNU_USSH_25032535_PhamMinhDuc</span>            <span class="hl-muted"># Thư mục gốc định danh sinh viên</span>
+    ├── <span class="hl-amber">📁 ThucHanh_PhamMinhDuc</span>                  <span class="hl-muted"># Không gian thực hành Bài 1.4</span>
+    │   ├── 📄 GhiChuQuanTrong.txt               <span class="hl-muted"># Tệp văn bản đã chuẩn hóa tên bằng PascalCase</span>
+    │   └── <span class="hl-amber">📁 TaiLieu</span>                           <span class="hl-muted"># Thư mục con lưu trữ tài liệu phân loại</span>
+    │       ├── 📄 GhiChuQuanTrong.txt           <span class="hl-muted"># Bản sao lưu (Copy &amp; Paste) &amp; Khôi phục từ Recycle Bin</span>
+    │       └── 📄 DiChuyen.txt                  <span class="hl-muted"># Tệp thực hành Cut &amp; Paste / Shift + Delete</span>
+    └── <span class="hl-amber">📁 HocPhan_NhapMonCNS_AI</span>                 <span class="hl-muted"># Lưu trữ sản phẩm Bài 1 → Bài 6</span>
+        ├── 📄 BT1_QuanLyTep_25032535.docx
+        ├── 📄 BT2_TimKiemHocThuat_25032535.docx
+        ├── 📄 BT3_KyThuatPrompt_25032535.docx
+        ├── 📄 BT4_HopTacTrucTuyen_25032535.docx
+        ├── 📄 BT5_SangTaoNoiDungAI_25032535.docx
+        └── 📄 BT6_SuDungAICoTrachNhiem_25032535.docx</pre>
+
+  <div class="bullet-cards">
+    <div class="b-card">
+      <strong>Quy tắc 1: Không dấu &amp; Không ký tự đặc biệt</strong>
+      <p>Sử dụng tiếng Việt không dấu (ví dụ: <code>GhiChuQuanTrong.txt</code>, <code>TaiLieu</code>), loại bỏ các ký tự gây xung đột hệ thống (<code>/ \ : * ? " &lt; &gt; |</code>).</p>
+    </div>
+    <div class="b-card">
+      <strong>Quy tắc 2: Cấu trúc định danh rõ nghĩa</strong>
+      <p>Kết hợp <code>[LoaiTaiLieu]_[NoiDungChinh]_[DinhDanh/NgayThang]</code> giúp nhận diện ngay nội dung mà không cần mở từng tệp.</p>
+    </div>
+  </div>
+</section>
+
+<section class="detail-section">
+  <h2><span class="sec-badge">3</span> Quy trình thực hiện &amp; 12 Ảnh chụp minh chứng thực tế</h2>
+  <p>Dưới đây là toàn bộ 12 bước thực hành trên Windows File Explorer từ bài làm gốc (bấm vào từng ảnh để phóng lớn chi tiết):</p>
+  <div class="evidence-grid">
+    <div class="ev-card" data-full="assets/img/bt1_01.webp" data-caption="Bước 01 — Mở File Explorer bằng tổ hợp phím Windows + E hoặc biểu tượng thư mục trên thanh tác vụ.">
+  <div class="ev-img-wrap">
+    <img src="assets/img/bt1_01.webp" alt="Mở File Explorer bằng tổ hợp phím Windows + E hoặc biểu tượng thư mục trên thanh tác vụ." loading="lazy" />
+    <span class="ev-zoom-tag">🔍 Bấm để phóng lớn</span>
+  </div>
+  <div class="ev-caption"><span>Bước 01</span>Mở File Explorer bằng tổ hợp phím Windows + E hoặc biểu tượng thư mục trên thanh tác vụ.</div>
+</div><div class="ev-card" data-full="assets/img/bt1_02.webp" data-caption="Bước 02 — Truy cập This PC và chọn ổ đĩa/thư mục lưu trữ dữ liệu học tập riêng biệt.">
+  <div class="ev-img-wrap">
+    <img src="assets/img/bt1_02.webp" alt="Truy cập This PC và chọn ổ đĩa/thư mục lưu trữ dữ liệu học tập riêng biệt." loading="lazy" />
+    <span class="ev-zoom-tag">🔍 Bấm để phóng lớn</span>
+  </div>
+  <div class="ev-caption"><span>Bước 02</span>Truy cập This PC và chọn ổ đĩa/thư mục lưu trữ dữ liệu học tập riêng biệt.</div>
+</div><div class="ev-card" data-full="assets/img/bt1_03.webp" data-caption="Bước 03 — Tạo thư mục thực hành gốc chuẩn hóa không dấu: ThucHanh_hotensinhvien.">
+  <div class="ev-img-wrap">
+    <img src="assets/img/bt1_03.webp" alt="Tạo thư mục thực hành gốc chuẩn hóa không dấu: ThucHanh_hotensinhvien." loading="lazy" />
+    <span class="ev-zoom-tag">🔍 Bấm để phóng lớn</span>
+  </div>
+  <div class="ev-caption"><span>Bước 03</span>Tạo thư mục thực hành gốc chuẩn hóa không dấu: ThucHanh_hotensinhvien.</div>
+</div><div class="ev-card" data-full="assets/img/bt1_04.webp" data-caption="Bước 04 — Truy cập vào không gian bên trong thư mục thực hành vừa khởi tạo.">
+  <div class="ev-img-wrap">
+    <img src="assets/img/bt1_04.webp" alt="Truy cập vào không gian bên trong thư mục thực hành vừa khởi tạo." loading="lazy" />
+    <span class="ev-zoom-tag">🔍 Bấm để phóng lớn</span>
+  </div>
+  <div class="ev-caption"><span>Bước 04</span>Truy cập vào không gian bên trong thư mục thực hành vừa khởi tạo.</div>
+</div><div class="ev-card" data-full="assets/img/bt1_05.webp" data-caption="Bước 05 — Tạo mới tệp tin văn bản GhiChu.txt (New → Text Document).">
+  <div class="ev-img-wrap">
+    <img src="assets/img/bt1_05.webp" alt="Tạo mới tệp tin văn bản GhiChu.txt (New → Text Document)." loading="lazy" />
+    <span class="ev-zoom-tag">🔍 Bấm để phóng lớn</span>
+  </div>
+  <div class="ev-caption"><span>Bước 05</span>Tạo mới tệp tin văn bản GhiChu.txt (New → Text Document).</div>
+</div><div class="ev-card" data-full="assets/img/bt1_06.webp" data-caption="Bước 06 — Đổi tên tệp tin (Rename) từ GhiChu.txt thành GhiChuQuanTrong.txt rõ nghĩa.">
+  <div class="ev-img-wrap">
+    <img src="assets/img/bt1_06.webp" alt="Đổi tên tệp tin (Rename) từ GhiChu.txt thành GhiChuQuanTrong.txt rõ nghĩa." loading="lazy" />
+    <span class="ev-zoom-tag">🔍 Bấm để phóng lớn</span>
+  </div>
+  <div class="ev-caption"><span>Bước 06</span>Đổi tên tệp tin (Rename) từ GhiChu.txt thành GhiChuQuanTrong.txt rõ nghĩa.</div>
+</div><div class="ev-card" data-full="assets/img/bt1_07.webp" data-caption="Bước 07 — Thiết lập thư mục con phân cấp chuyên biệt mang tên TaiLieu.">
+  <div class="ev-img-wrap">
+    <img src="assets/img/bt1_07.webp" alt="Thiết lập thư mục con phân cấp chuyên biệt mang tên TaiLieu." loading="lazy" />
+    <span class="ev-zoom-tag">🔍 Bấm để phóng lớn</span>
+  </div>
+  <div class="ev-caption"><span>Bước 07</span>Thiết lập thư mục con phân cấp chuyên biệt mang tên TaiLieu.</div>
+</div><div class="ev-card" data-full="assets/img/bt1_08.webp" data-caption="Bước 08 — Sao chép (Copy &amp; Paste / Ctrl+C → Ctrl+V) tệp GhiChuQuanTrong.txt vào thư mục TaiLieu.">
+  <div class="ev-img-wrap">
+    <img src="assets/img/bt1_08.webp" alt="Sao chép (Copy &amp; Paste / Ctrl+C → Ctrl+V) tệp GhiChuQuanTrong.txt vào thư mục TaiLieu." loading="lazy" />
+    <span class="ev-zoom-tag">🔍 Bấm để phóng lớn</span>
+  </div>
+  <div class="ev-caption"><span>Bước 08</span>Sao chép (Copy &amp; Paste / Ctrl+C → Ctrl+V) tệp GhiChuQuanTrong.txt vào thư mục TaiLieu.</div>
+</div><div class="ev-card" data-full="assets/img/bt1_09.webp" data-caption="Bước 09 — Tạo tệp DiChuyen.txt và di chuyển (Cut &amp; Paste / Ctrl+X → Ctrl+V) sang thư mục TaiLieu.">
+  <div class="ev-img-wrap">
+    <img src="assets/img/bt1_09.webp" alt="Tạo tệp DiChuyen.txt và di chuyển (Cut &amp; Paste / Ctrl+X → Ctrl+V) sang thư mục TaiLieu." loading="lazy" />
+    <span class="ev-zoom-tag">🔍 Bấm để phóng lớn</span>
+  </div>
+  <div class="ev-caption"><span>Bước 09</span>Tạo tệp DiChuyen.txt và di chuyển (Cut &amp; Paste / Ctrl+X → Ctrl+V) sang thư mục TaiLieu.</div>
+</div><div class="ev-card" data-full="assets/img/bt1_10.webp" data-caption="Bước 10 — Xóa tệp tin tạm thời (Delete) đưa GhiChuQuanTrong.txt vào Recycle Bin.">
+  <div class="ev-img-wrap">
+    <img src="assets/img/bt1_10.webp" alt="Xóa tệp tin tạm thời (Delete) đưa GhiChuQuanTrong.txt vào Recycle Bin." loading="lazy" />
+    <span class="ev-zoom-tag">🔍 Bấm để phóng lớn</span>
+  </div>
+  <div class="ev-caption"><span>Bước 10</span>Xóa tệp tin tạm thời (Delete) đưa GhiChuQuanTrong.txt vào Recycle Bin.</div>
+</div><div class="ev-card" data-full="assets/img/bt1_11.webp" data-caption="Bước 11 — Thực hành xóa vĩnh viễn tệp DiChuyen.txt bằng tổ hợp Shift + Delete kèm hộp thoại xác nhận.">
+  <div class="ev-img-wrap">
+    <img src="assets/img/bt1_11.webp" alt="Thực hành xóa vĩnh viễn tệp DiChuyen.txt bằng tổ hợp Shift + Delete kèm hộp thoại xác nhận." loading="lazy" />
+    <span class="ev-zoom-tag">🔍 Bấm để phóng lớn</span>
+  </div>
+  <div class="ev-caption"><span>Bước 11</span>Thực hành xóa vĩnh viễn tệp DiChuyen.txt bằng tổ hợp Shift + Delete kèm hộp thoại xác nhận.</div>
+</div><div class="ev-card" data-full="assets/img/bt1_12.webp" data-caption="Bước 12 — Mở Recycle Bin và khôi phục (Restore) tệp GhiChuQuanTrong.txt quay về đúng vị trí ban đầu.">
+  <div class="ev-img-wrap">
+    <img src="assets/img/bt1_12.webp" alt="Mở Recycle Bin và khôi phục (Restore) tệp GhiChuQuanTrong.txt quay về đúng vị trí ban đầu." loading="lazy" />
+    <span class="ev-zoom-tag">🔍 Bấm để phóng lớn</span>
+  </div>
+  <div class="ev-caption"><span>Bước 12</span>Mở Recycle Bin và khôi phục (Restore) tệp GhiChuQuanTrong.txt quay về đúng vị trí ban đầu.</div>
+</div>
+  </div>
+</section>
+
+        <div class="detail-pager">
+          <a href="index.html" class="btn-ghost">← Trang Giới thiệu</a>
+          <a href="du-an.html" class="btn-ghost">Danh sách 6 Dự án</a>
+          <a href="bai-2.html" class="btn-primary-blue">Bài 2 tiếp theo →</a>
+        </div>
+      </main>
+    </div>
+
+    <footer class="site-footer">
+      <div><strong>Phạm Minh Đức</strong> · MSSV: 25032535 · Lớp QHX13 · Ngành Thông tin - Thư viện (VNU-USSH)</div>
+      <div class="footer-links">
+        <a href="index.html">Giới thiệu</a>
+        <a href="du-an.html">Dự án (6 Bài tập)</a>
+        <a href="tong-ket.html">Tổng kết</a>
+      </div>
+    </footer>
+  </div>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

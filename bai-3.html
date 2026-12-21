@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bài 3: Viết Prompt hiệu quả cho các tác vụ học tập · Phạm Minh Đức | VNU-USSH</title>
+  <meta name="description" content="Bài tập 2 mục 3.4 - So sánh 9 phiên bản Prompt Cơ bản, Cải tiến, Nâng cao trên ChatGPT." />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <div class="page-shell">
+    <header class="topbar">
+      <a href="index.html" class="brand">
+        <span class="brand-script">Đức<span>.</span></span>
+        <span class="brand-tag">25032535 · VNU-USSH</span>
+      </a>
+      <nav aria-label="Điều hướng chính">
+        <ul class="nav-links">
+          <li><a href="index.html" class="nav-link">Giới thiệu</a></li>
+          <li><a href="du-an.html" class="nav-link active">Dự án</a></li>
+          <li><a href="tong-ket.html" class="nav-link">Tổng kết</a></li>
+        </ul>
+      </nav>
+      <a href="assets/docs/bt3.docx" download class="btn-talk">
+        ⬇ Tải bt3.docx
+      </a>
+    </header>
+
+    <div class="detail-layout">
+      <aside class="detail-sidebar" aria-label="Danh sách 6 bài tập">
+        <div class="sidebar-stick">
+          <div class="sidebar-heading">Hệ thống 6 Bài tập</div>
+          <ul class="task-nav-list">
+            <li class="task-nav-item"><a href="bai-1.html"><span class="task-nav-num">01</span><span>Quản lý tệp & thư mục</span></a></li>
+<li class="task-nav-item"><a href="bai-2.html"><span class="task-nav-num">02</span><span>Thông tin học thuật</span></a></li>
+<li class="task-nav-item"><a href="bai-3.html" class="active"><span class="task-nav-num">03</span><span>Viết Prompt hiệu quả</span></a></li>
+<li class="task-nav-item"><a href="bai-4.html"><span class="task-nav-num">04</span><span>Hợp tác trực tuyến</span></a></li>
+<li class="task-nav-item"><a href="bai-5.html"><span class="task-nav-num">05</span><span>Sáng tạo nội dung AI</span></a></li>
+<li class="task-nav-item"><a href="bai-6.html"><span class="task-nav-num">06</span><span>Liêm chính & Đạo đức AI</span></a></li>
+          </ul>
+          <div class="sidebar-download-box">
+            <h4>Tài liệu bài làm gốc</h4>
+            <p>Tải trực tiếp tệp báo cáo Word nguyên bản đã nộp cho học phần.</p>
+            <a href="assets/docs/bt3.docx" download class="btn-primary-blue" style="width:100%; justify-content:center; padding:10px 14px; font-size:0.82rem;">
+              ⬇ Tải về bt3.docx
+            </a>
+          </div>
+        </div>
+      </aside>
+
+      <main class="detail-main">
+        <div class="breadcrumb">
+          <a href="index.html">Giới thiệu</a> <span>/</span> <a href="du-an.html">Dự án</a> <span>/</span> <span>Bài 3</span>
+        </div>
+        
+<header class="detail-header">
+  <div class="creation-cat"><span class="creation-num">BÀI 03</span> Bài 3: Tổng quan về trí tuệ nhân tạo · Mục 3.4</div>
+  <h1 class="detail-title">Thử nghiệm và đánh giá hiệu quả các kỹ thuật viết Prompt trong học tập</h1>
+  <p style="color:var(--ink-soft);">Công cụ thực nghiệm: <strong>ChatGPT</strong> · Chủ đề thử nghiệm: <strong>Trí tuệ nhân tạo trong giáo dục &amp; Machine Learning</strong></p>
+  <div class="detail-req-box">
+    <strong>Yêu cầu đề bài (Mục 3.4):</strong> Trình bày sự so sánh giữa Prompt ban đầu và Prompt cải tiến cùng kết quả đầu ra từ AI.
+  </div>
+</header>
+
+<section class="detail-section">
+  <h2><span class="sec-badge">1</span> Mục tiêu &amp; Thiết kế thực nghiệm</h2>
+  <p>Chất lượng câu trả lời của AI phụ thuộc trực tiếp vào cấu trúc câu lệnh (prompt). Bài thực hành lựa chọn <strong>3 nhiệm vụ học tập phổ biến</strong> của sinh viên đại học và xây dựng <strong>3 cấp độ Prompt (Cơ bản → Cải tiến → Nâng cao)</strong> cho mỗi nhiệm vụ (tổng cộng 9 kịch bản thực nghiệm) để đối chiếu độ chính xác, tính hệ thống và khả năng kiểm soát ảo giác.</p>
+</section>
+
+<section class="detail-section">
+  <h2><span class="sec-badge">2</span> Đối chiếu Prompt &amp; Kết quả đầu ra trên 3 Nhiệm vụ học tập</h2>
+
+  <h3>2.1. Nhiệm vụ 1: Tóm tắt tài liệu học thuật (“Ứng dụng AI trong giáo dục”)</h3>
+  <div class="prompt-compare-grid">
+    <div class="prompt-box tier-1">
+      <span class="prompt-tier-badge">Prompt 1 · Cơ bản</span>
+      <div class="prompt-quote">“Hãy tóm tắt nội dung về ứng dụng trí tuệ nhân tạo trong giáo dục, nêu những ý chính, lợi ích và hạn chế của AI trong học tập.”</div>
+      <div class="prompt-eval"><strong>Đầu ra AI:</strong> Bản tóm tắt ngắn, khái quát, chưa phân chia rõ các luận điểm và không kiểm soát độ dài.</div>
+    </div>
+    <div class="prompt-box tier-2">
+      <span class="prompt-tier-badge">Prompt 2 · Cải tiến</span>
+      <div class="prompt-quote">“Đóng vai trợ lý học thuật tóm tắt chủ đề ‘Ứng dụng AI trong giáo dục’ trong 200–250 từ: trình bày mục tiêu, 3 lợi ích nổi bật, 2 hạn chế/thách thức và kết luận ngắn gọn; ngôn ngữ học thuật dễ hiểu, không tự thêm thông tin ngoài tài liệu.”</div>
+      <div class="prompt-eval"><strong>Đầu ra AI:</strong> Cấu trúc 4 phần rõ ràng, đúng giới hạn từ, luận điểm mạch lạc dễ theo dõi.</div>
+    </div>
+    <div class="prompt-box tier-3">
+      <span class="prompt-tier-badge">Prompt 3 · Nâng cao (Tối ưu)</span>
+      <div class="prompt-quote">“Bạn là chuyên gia nghiên cứu giáo dục. Bối cảnh: sinh viên ĐH tìm hiểu tác động của AI. Cấu trúc 4 phần (Giới thiệu, 3 luận điểm kèm phân tích theo mẫu Few-shot, Lợi ích &amp; hạn chế, Bài học cho sinh viên), 200–250 từ. Nếu chưa cung cấp tài liệu gốc, phải nêu rõ đây là tổng quan chủ đề chứ không bịa nguồn nghiên cứu.”</div>
+      <div class="prompt-eval"><strong>Đầu ra AI:</strong> Tính hệ thống vượt trội, tách bạch luận điểm – phân tích và triệt tiêu hiện tượng AI giả vờ trích dẫn nghiên cứu cụ thể.</div>
+    </div>
+  </div>
+  <div class="evidence-grid cols-3">
+    <div class="ev-card" data-full="assets/img/bt3_01.webp" data-caption="Nhiệm vụ 1 · Prompt Cơ bản — Kết quả ChatGPT cho Prompt tóm tắt cơ bản">
+  <div class="ev-img-wrap">
+    <img src="assets/img/bt3_01.webp" alt="Kết quả ChatGPT cho Prompt tóm tắt cơ bản" loading="lazy" />
+    <span class="ev-zoom-tag">🔍 Bấm để phóng lớn</span>
+  </div>
+  <div class="ev-caption"><span>Nhiệm vụ 1 · Prompt Cơ bản</span>Kết quả ChatGPT cho Prompt tóm tắt cơ bản</div>
+</div>
+    <div class="ev-card" data-full="assets/img/bt3_02.webp" data-caption="Nhiệm vụ 1 · Prompt Cải tiến — Kết quả ChatGPT khi bổ sung vai trò và giới hạn số từ">
+  <div class="ev-img-wrap">
+    <img src="assets/img/bt3_02.webp" alt="Kết quả ChatGPT khi bổ sung vai trò và giới hạn số từ" loading="lazy" />
+    <span class="ev-zoom-tag">🔍 Bấm để phóng lớn</span>
+  </div>
+  <div class="ev-caption"><span>Nhiệm vụ 1 · Prompt Cải tiến</span>Kết quả ChatGPT khi bổ sung vai trò và giới hạn số từ</div>
+</div>
+    <div class="ev-card" data-full="assets/img/bt3_03.webp" data-caption="Nhiệm vụ 1 · Prompt Nâng cao — Kết quả ChatGPT với Few-shot &amp; ràng buộc chống ảo giác nguồn">
+  <div class="ev-img-wrap">
+    <img src="assets/img/bt3_03.webp" alt="Kết quả ChatGPT với Few-shot &amp; ràng buộc chống ảo giác nguồn" loading="lazy" />
+    <span class="ev-zoom-tag">🔍 Bấm để phóng lớn</span>
+  </div>
+  <div class="ev-caption"><span>Nhiệm vụ 1 · Prompt Nâng cao</span>Kết quả ChatGPT với Few-shot &amp; ràng buộc chống ảo giác nguồn</div>
+</div>
+  </div>
+
+  <h3>2.2. Nhiệm vụ 2: Giải thích khái niệm phức tạp (“Machine Learning - Học máy”)</h3>
+  <div class="prompt-compare-grid">
+    <div class="prompt-box tier-1">
+      <span class="prompt-tier-badge">Prompt 1 · Cơ bản</span>
+      <div class="prompt-quote">“Hãy giải thích khái niệm Machine Learning (Học máy) một cách đơn giản, dễ hiểu và cho ví dụ thực tế.”</div>
+      <div class="prompt-eval"><strong>Đầu ra AI:</strong> Nêu đúng định nghĩa ngắn nhưng thiếu quy trình hoạt động và chưa phân biệt với lập trình truyền thống.</div>
+    </div>
+    <div class="prompt-box tier-2">
+      <span class="prompt-tier-badge">Prompt 2 · Cải tiến</span>
+      <div class="prompt-quote">“Đóng vai giảng viên CNTT giải thích Machine Learning cho sinh viên chưa chuyên lập trình: định nghĩa, nguyên lý qua các bước, phân biệt với lập trình truyền thống, 2 ví dụ thực tế, ưu/nhược điểm và tóm tắt cuối bài.”</div>
+      <div class="prompt-eval"><strong>Đầu ra AI:</strong> Chia mục rõ ràng, dễ tiếp cận hơn cho người mới bắt đầu.</div>
+    </div>
+    <div class="prompt-box tier-3">
+      <span class="prompt-tier-badge">Prompt 3 · Nâng cao (Role + Step-by-step + Few-shot)</span>
+      <div class="prompt-quote">“Giảng viên ĐH chuyên ngành AI giảng cho sinh viên năm nhất: định nghĩa ngắn + phép so sánh đời sống (nhận biết chó/mèo), quy trình 4 bước (thu thập dữ liệu → huấn luyện → kiểm tra → dự đoán), bảng so sánh với lập trình truyền thống, 3 ví dụ (nhận diện khuôn mặt, đề xuất video, lọc thư rác) và lưu ý thận trọng.”</div>
+      <div class="prompt-eval"><strong>Đầu ra AI:</strong> Giàu tính sư phạm, có bảng đối chiếu trực quan và phép ẩn dụ dễ hiểu bản chất.</div>
+    </div>
+  </div>
+  <div class="evidence-grid cols-3">
+    <div class="ev-card" data-full="assets/img/bt3_04.webp" data-caption="Nhiệm vụ 2 · Prompt Cơ bản — Kết quả giải thích Machine Learning với Prompt cơ bản">
+  <div class="ev-img-wrap">
+    <img src="assets/img/bt3_04.webp" alt="Kết quả giải thích Machine Learning với Prompt cơ bản" loading="lazy" />
+    <span class="ev-zoom-tag">🔍 Bấm để phóng lớn</span>
+  </div>
+  <div class="ev-caption"><span>Nhiệm vụ 2 · Prompt Cơ bản</span>Kết quả giải thích Machine Learning với Prompt cơ bản</div>
+</div>
+    <div class="ev-card" data-full="assets/img/bt3_05.webp" data-caption="Nhiệm vụ 2 · Prompt Cải tiến — Kết quả giải thích Machine Learning khi định hướng đối tượng">
+  <div class="ev-img-wrap">
+    <img src="assets/img/bt3_05.webp" alt="Kết quả giải thích Machine Learning khi định hướng đối tượng" loading="lazy" />
+    <span class="ev-zoom-tag">🔍 Bấm để phóng lớn</span>
+  </div>
+  <div class="ev-caption"><span>Nhiệm vụ 2 · Prompt Cải tiến</span>Kết quả giải thích Machine Learning khi định hướng đối tượng</div>
+</div>
+    <div class="ev-card" data-full="assets/img/bt3_06.webp" data-caption="Nhiệm vụ 2 · Prompt Nâng cao — Kết quả giảng dạy từng bước kèm bảng so sánh trực quan">
+  <div class="ev-img-wrap">
+    <img src="assets/img/bt3_06.webp" alt="Kết quả giảng dạy từng bước kèm bảng so sánh trực quan" loading="lazy" />
+    <span class="ev-zoom-tag">🔍 Bấm để phóng lớn</span>
+  </div>
+  <div class="ev-caption"><span>Nhiệm vụ 2 · Prompt Nâng cao</span>Kết quả giảng dạy từng bước kèm bảng so sánh trực quan</div>
+</div>
+  </div>
+
+  <h3>2.3. Nhiệm vụ 3: Tạo bộ câu hỏi ôn tập (“Ứng dụng AI trong giáo dục”)</h3>
+  <div class="prompt-compare-grid">
+    <div class="prompt-box tier-1">
+      <span class="prompt-tier-badge">Prompt 1 · Cơ bản</span>
+      <div class="prompt-quote">“Hãy tạo 10 câu hỏi trắc nghiệm về chủ đề ứng dụng trí tuệ nhân tạo trong giáo dục, kèm đáp án.”</div>
+      <div class="prompt-eval"><strong>Đầu ra AI:</strong> 10 câu hỏi thiên về ghi nhớ máy móc, chưa phân hóa độ khó và thiếu lời giải thích.</div>
+    </div>
+    <div class="prompt-box tier-2">
+      <span class="prompt-tier-badge">Prompt 2 · Cải tiến</span>
+      <div class="prompt-quote">“Đóng vai giảng viên ĐH tạo 10 câu trắc nghiệm (A, B, C, D) và 5 câu tự luận ngắn bao quát khái niệm, ứng dụng, lợi ích, hạn chế, đạo đức AI; sắp xếp dễ đến khó kèm đáp án và giải thích ngắn gọn.”</div>
+      <div class="prompt-eval"><strong>Đầu ra AI:</strong> Kết hợp cả trắc nghiệm &amp; tự luận, có giải thích lý do chọn đáp án đúng.</div>
+    </div>
+    <div class="prompt-box tier-3">
+      <span class="prompt-tier-badge">Prompt 3 · Nâng cao (Role + Constraint + Few-shot)</span>
+      <div class="prompt-quote">“Chuyên gia thiết kế đánh giá năng lực ĐH: tạo 12 câu trắc nghiệm + 4 câu tự luận phân bổ theo 3 mức nhận thức (Nhận biết 30%, Thông hiểu 40%, Vận dụng 30%), kèm ví dụ mẫu Few-shot, giải thích đáp án, thang điểm chấm tự luận và bảng ma trận kiến thức.”</div>
+      <div class="prompt-eval"><strong>Đầu ra AI:</strong> Bộ đề hoàn chỉnh có ma trận nhận thức, phương án nhiễu hợp lý và rubric chấm điểm tự luận.</div>
+    </div>
+  </div>
+  <div class="evidence-grid cols-3">
+    <div class="ev-card" data-full="assets/img/bt3_07.webp" data-caption="Nhiệm vụ 3 · Prompt Cơ bản — Bộ 10 câu trắc nghiệm cơ bản trên ChatGPT">
+  <div class="ev-img-wrap">
+    <img src="assets/img/bt3_07.webp" alt="Bộ 10 câu trắc nghiệm cơ bản trên ChatGPT" loading="lazy" />
+    <span class="ev-zoom-tag">🔍 Bấm để phóng lớn</span>
+  </div>
+  <div class="ev-caption"><span>Nhiệm vụ 3 · Prompt Cơ bản</span>Bộ 10 câu trắc nghiệm cơ bản trên ChatGPT</div>
+</div>
+    <div class="ev-card" data-full="assets/img/bt3_08.webp" data-caption="Nhiệm vụ 3 · Prompt Cải tiến — Bộ câu hỏi kết hợp trắc nghiệm &amp; tự luận có giải thích">
+  <div class="ev-img-wrap">
+    <img src="assets/img/bt3_08.webp" alt="Bộ câu hỏi kết hợp trắc nghiệm &amp; tự luận có giải thích" loading="lazy" />
+    <span class="ev-zoom-tag">🔍 Bấm để phóng lớn</span>
+  </div>
+  <div class="ev-caption"><span>Nhiệm vụ 3 · Prompt Cải tiến</span>Bộ câu hỏi kết hợp trắc nghiệm &amp; tự luận có giải thích</div>
+</div>
+    <div class="ev-card" data-full="assets/img/bt3_09.webp" data-caption="Nhiệm vụ 3 · Prompt Nâng cao — Bộ đề phân hóa Nhận biết - Thông hiểu - Vận dụng kèm thang điểm">
+  <div class="ev-img-wrap">
+    <img src="assets/img/bt3_09.webp" alt="Bộ đề phân hóa Nhận biết - Thông hiểu - Vận dụng kèm thang điểm" loading="lazy" />
+    <span class="ev-zoom-tag">🔍 Bấm để phóng lớn</span>
+  </div>
+  <div class="ev-caption"><span>Nhiệm vụ 3 · Prompt Nâng cao</span>Bộ đề phân hóa Nhận biết - Thông hiểu - Vận dụng kèm thang điểm</div>
+</div>
+  </div>
+</section>
+
+<section class="detail-section">
+  <h2><span class="sec-badge">3</span> Bảng so sánh tổng hợp &amp; Công thức Prompt hiệu quả</h2>
+  <div class="table-wrap"><table class="data-table"><thead><tr><th>Nhiệm vụ</th><th>Prompt cơ bản</th><th>Prompt cải tiến</th><th>Prompt nâng cao</th></tr></thead><tbody><tr><td>Tóm tắt tài liệu</td><td>Ngắn gọn nhưng khá chung chung</td><td>Có cấu trúc, đủ các nội dung chính</td><td>Có bối cảnh, tiêu chí, giới hạn và kiểm soát tính trung thực</td></tr><tr><td>Giải thích khái niệm</td><td>Dễ hiểu nhưng thiếu chiều sâu</td><td>Giải thích rõ và có ví dụ</td><td>Giải thích từng bước, có so sánh và ví dụ minh họa</td></tr><tr><td>Tạo câu hỏi ôn tập</td><td>Có câu hỏi và đáp án</td><td>Có nhiều dạng câu hỏi, giải thích</td><td>Phân hóa mức độ nhận thức, có đáp án và thang điểm</td></tr></tbody></table></div>
+  <pre class="code-tree"><span class="hl-amber">CÔNG THỨC ĐÚC KẾT TỪ THỰC NGHIỆM:</span>
+<span class="hl-green">PROMPT HIỆU QUẢ</span> = <span class="hl-blue">VAI TRÒ (Role)</span> + <span class="hl-blue">BỐI CẢNH &amp; ĐỐI TƯỢNG (Context)</span> + <span class="hl-blue">NHIỆM VỤ CỤ THỂ (Task)</span>
+                + <span class="hl-blue">VÍ DỤ MẪU (Few-shot)</span> + <span class="hl-blue">CẤU TRÚC ĐẦU RA (Format)</span> + <span class="hl-blue">RÀNG BUỘC KIỂM CHỨNG (Constraints)</span></pre>
+  <div class="bullet-cards">
+    <div class="b-card"><strong>1–4. Định hướng đầu vào</strong><p>(1) Xác định mục tiêu rõ ràng; (2) Cung cấp đầy đủ bối cảnh &amp; trình độ người đọc; (3) Sử dụng Role Prompting; (4) Chia nhiệm vụ lớn thành từng bước nhỏ (Step-by-step).</p></div>
+    <div class="b-card"><strong>5–8. Kiểm soát chất lượng đầu ra</strong><p>(5) Quy định cấu trúc đầu ra (bảng, danh sách, đoạn); (6) Cung cấp mẫu Few-shot; (7) Đặt giới hạn độ dài &amp; phạm vi; (8) Luôn tự kiểm chứng với tài liệu gốc.</p></div>
+  </div>
+</section>
+
+        <div class="detail-pager">
+          <a href="bai-2.html" class="btn-ghost">← Bài 2</a>
+          <a href="du-an.html" class="btn-ghost">Danh sách 6 Dự án</a>
+          <a href="bai-4.html" class="btn-primary-blue">Bài 4 tiếp theo →</a>
+        </div>
+      </main>
+    </div>
+
+    <footer class="site-footer">
+      <div><strong>Phạm Minh Đức</strong> · MSSV: 25032535 · Lớp QHX13 · Ngành Thông tin - Thư viện (VNU-USSH)</div>
+      <div class="footer-links">
+        <a href="index.html">Giới thiệu</a>
+        <a href="du-an.html">Dự án (6 Bài tập)</a>
+        <a href="tong-ket.html">Tổng kết</a>
+      </div>
+    </footer>
+  </div>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
